@@ -1,0 +1,13 @@
+{
+  "name": "nfc-review-card",
+  "version": "1.1.0",
+  "description": "Free NFC tap-to-review landing page for small shops: Google Review, UPI Pay, WhatsApp, Instagram, Maps and Call in one tap.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/logic.test.mjs",
+    "serve": "python3 -m http.server 8000"
+  },
+  "license": "MIT",
+  "author": "Rutvik Guna"
+}
